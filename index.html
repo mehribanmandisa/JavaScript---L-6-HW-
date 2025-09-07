@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html>
+
+    <head>
+        <title>Objects & Arrays Example</title>
+    </head>
+
+    <body>
+        <h2>Objects and Arrays in JS</h2>
+
+        <div id="output"></div>
+
+        <script>
+            // 1. Create an object
+            let student = {
+                name: "Rahim",
+                age: 21,
+                course: "Computer Science"
+            };
+
+            // 2. Create an array
+            let fruits = ["Mango", "Banana", "Apple", "Orange"];
+
+            // 3. Display using object keys
+            let result = "<b>Object Data:</b><br>";
+            result += "Name: " + student.name + "<br>";
+            result += "Age: " + student["age"] + "<br>";
+            result += "Course: " + student.course + "<br><br>";
+
+            // 4. Display using array index
+            result += "<b>Array Data:</b><br>";
+            result += "First fruit: " + fruits[0] + "<br>";
+            result += "Second fruit: " + fruits[1] + "<br><br>";
+
+            // 5. Display whole array using join()
+            result += "<b>Array using join():</b><br>";
+            result += fruits.join(" , ") + "<br><br>";
+
+            // 6. Pop last element from array
+            let popped = fruits.pop();
+            result += "<b>After pop():</b><br>";
+            result += "Popped item: " + popped + "<br>";
+            result += "Remaining fruits: " + fruits.join(" , ") + "<br>";
+
+            // 7. Show in DOM
+            document.getElementById("output").innerHTML = result;
+        </script>
+    </body>
+
+    </html>
+
+</body>
+
+</html>
